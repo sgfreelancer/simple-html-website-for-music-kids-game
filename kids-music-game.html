@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kids Music Game</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background: linear-gradient(to right, #ffecd2, #fcb69f);
+    }
+
+    h1 {
+        color: #333;
+    }
+
+    .note {
+        display: inline-block;
+        width: 80px;
+        height: 80px;
+        margin: 10px;
+        line-height: 80px;
+        font-size: 24px;
+        font-weight: bold;
+        color: white;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    .C { background: #ff4d4d; }
+    .D { background: #ff944d; }
+    .E { background: #ffd24d; }
+    .F { background: #4dff88; }
+    .G { background: #4dd2ff; }
+    .A { background: #4d79ff; }
+    .B { background: #b84dff; }
+
+    .note:hover {
+        transform: scale(1.1);
+    }
+</style>
+</head>
+<body>
+
+<h1>🎵 Kids Music Game 🎵</h1>
+<p>Click the notes to play sounds!</p>
+
+<div>
+    <div class="note C" onclick="playSound('C')">C</div>
+    <div class="note D" onclick="playSound('D')">D</div>
+    <div class="note E" onclick="playSound('E')">E</div>
+    <div class="note F" onclick="playSound('F')">F</div>
+    <div class="note G" onclick="playSound('G')">G</div>
+    <div class="note A" onclick="playSound('A')">A</div>
+    <div class="note B" onclick="playSound('B')">B</div>
+</div>
+
+<script>
+function playSound(note) {
+    let audio = new Audio();
+
+    // Replace with real sound files if available
+    switch(note) {
+        case 'C': audio.src = 'https://www.soundjay.com/button/sounds/button-1.mp3'; break;
+        case 'D': audio.src = 'https://www.soundjay.com/button/sounds/button-2.mp3'; break;
+        case 'E': audio.src = 'https://www.soundjay.com/button/sounds/button-3.mp3'; break;
+        case 'F': audio.src = 'https://www.soundjay.com/button/sounds/button-4.mp3'; break;
+        case 'G': audio.src = 'https://www.soundjay.com/button/sounds/button-5.mp3'; break;
+        case 'A': audio.src = 'https://www.soundjay.com/button/sounds/button-6.mp3'; break;
+        case 'B': audio.src = 'https://www.soundjay.com/button/sounds/button-7.mp3'; break;
+    }
+
+    audio.play();
+}
+</script>
+
+</body>
+</html>
